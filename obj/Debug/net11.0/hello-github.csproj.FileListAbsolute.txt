@@ -1,0 +1,17 @@
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.sourcelink.json
+C:\Users\User\OneDrive\Desktop\hello-github\bin\Debug\net11.0\hello-github.exe
+C:\Users\User\OneDrive\Desktop\hello-github\bin\Debug\net11.0\hello-github.deps.json
+C:\Users\User\OneDrive\Desktop\hello-github\bin\Debug\net11.0\hello-github.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\hello-github\bin\Debug\net11.0\hello-github.runtimeconfig.dev.json
+C:\Users\User\OneDrive\Desktop\hello-github\bin\Debug\net11.0\hello-github.dll
+C:\Users\User\OneDrive\Desktop\hello-github\bin\Debug\net11.0\hello-github.pdb
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.dll
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\refint\hello-github.dll
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.pdb
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-github.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\ref\hello-github.dll
+C:\Users\User\OneDrive\Desktop\hello-github\obj\Debug\net11.0\hello-gi.A921FCC9.Up2Date
